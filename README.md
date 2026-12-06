@@ -17,19 +17,19 @@ const bhargav = {
 
 ### ⏱️ Code Time & Weekly Breakdown
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-507%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-507%20hrs%2047%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-103%20hrs%208%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-39-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.98%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.08%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 274 Contributions in the Year 2026
+> 🏆 275 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -40,21 +40,21 @@ const bhargav = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                523 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
-🌆 Daytime                2382 commits        ████████████░░░░░░░░░░░░░   47.04 % 
-🌃 Evening                2098 commits        ██████████░░░░░░░░░░░░░░░   41.43 % 
-🌙 Night                  61 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+🌞 Morning                542 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
+🌆 Daytime                2462 commits        ████████████░░░░░░░░░░░░░   46.90 % 
+🌃 Evening                2179 commits        ██████████░░░░░░░░░░░░░░░   41.51 % 
+🌙 Night                  66 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   1099 commits        █████░░░░░░░░░░░░░░░░░░░░   21.70 % 
-Tuesday                  915 commits         █████░░░░░░░░░░░░░░░░░░░░   18.07 % 
-Wednesday                854 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.86 % 
-Thursday                 557 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
-Friday                   841 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.61 % 
-Saturday                 450 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
-Sunday                   348 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
+Monday                   1137 commits        █████░░░░░░░░░░░░░░░░░░░░   21.66 % 
+Tuesday                  950 commits         █████░░░░░░░░░░░░░░░░░░░░   18.10 % 
+Wednesday                889 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.94 % 
+Thursday                 576 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
+Friday                   872 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.61 % 
+Saturday                 464 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
+Sunday                   361 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.88 % 
 ```
 
 
@@ -64,17 +64,17 @@ Sunday                   348 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   58 mins             ██████████░░░░░░░░░░░░░░░   38.90 % 
-Text                     47 mins             ████████░░░░░░░░░░░░░░░░░   31.61 % 
-Bash                     13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
-JSON                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
-TeX                      9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
+Text                     1 hr 13 mins        █████████░░░░░░░░░░░░░░░░   37.01 % 
+Python                   1 hr 5 mins         ████████░░░░░░░░░░░░░░░░░   33.17 % 
+Bash                     13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
+JSON                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
+TeX                      9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 31 mins       █████████████████████████   100.00 % 
+VS Code                  3 hrs 18 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  2 hrs 31 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 18 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -100,7 +100,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BhargavRaghuram/BhargavRaghuram/master/assets/bar_graph.png)
 
 
- Last Updated on 05/12/2026 06:57:49 UTC
+ Last Updated on 06/12/2026 06:46:16 UTC
 <!--END_SECTION:waka-->
 
 ---
