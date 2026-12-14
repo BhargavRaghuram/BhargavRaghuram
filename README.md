@@ -23,13 +23,13 @@ const bhargav = {
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.36%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.07%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 283 Contributions in the Year 2026
+> 🏆 288 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -40,21 +40,21 @@ const bhargav = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                790 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
-🌆 Daytime                3507 commits        ███████████░░░░░░░░░░░░░░   45.60 % 
-🌃 Evening                3255 commits        ███████████░░░░░░░░░░░░░░   42.32 % 
-🌙 Night                  139 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
+🌞 Morning                733 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
+🌆 Daytime                3267 commits        ███████████░░░░░░░░░░░░░░   45.78 % 
+🌃 Evening                3016 commits        ███████████░░░░░░░░░░░░░░   42.26 % 
+🌙 Night                  121 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   1635 commits        █████░░░░░░░░░░░░░░░░░░░░   21.26 % 
-Tuesday                  1419 commits        █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
-Wednesday                1348 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.53 % 
-Thursday                 825 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
-Friday                   1281 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.66 % 
-Saturday                 646 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
-Sunday                   537 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
+Monday                   1519 commits        █████░░░░░░░░░░░░░░░░░░░░   21.28 % 
+Tuesday                  1312 commits        █████░░░░░░░░░░░░░░░░░░░░   18.38 % 
+Wednesday                1241 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
+Thursday                 767 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
+Friday                   1185 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
+Saturday                 604 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+Sunday                   509 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
 ```
 
 
@@ -64,17 +64,17 @@ Sunday                   537 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Text                     2 hrs 11 mins       █████████████████░░░░░░░░   68.13 % 
-TypeScript               21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
-Python                   21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
-JSON                     18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+Text                     2 hrs 5 mins        ██████████████░░░░░░░░░░░   54.95 % 
+Markdown                 28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
+TypeScript               21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.50 % 
+JSON                     18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
+Python                   17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 12 mins       █████████████████████████   100.00 % 
+VS Code                  3 hrs 48 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  3 hrs 12 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 48 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -100,7 +100,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BhargavRaghuram/BhargavRaghuram/master/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 12:39:43 UTC
+ Last Updated on 14/12/2026 13:21:05 UTC
 <!--END_SECTION:waka-->
 
 ---
