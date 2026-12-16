@@ -17,7 +17,7 @@ const bhargav = {
 
 ### ⏱️ Code Time & Weekly Breakdown
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-512%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-512%20hrs%2035%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-103%20hrs%208%20mins-blue?style=flat)
 
@@ -64,17 +64,17 @@ Sunday                   470 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Markdown                 28 mins             █████░░░░░░░░░░░░░░░░░░░░   21.97 % 
-Text                     24 mins             █████░░░░░░░░░░░░░░░░░░░░   19.18 % 
-TypeScript               21 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-JSON                     20 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
-Python                   17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
+Markdown                 28 mins             ███████░░░░░░░░░░░░░░░░░░   26.55 % 
+TypeScript               21 mins             █████░░░░░░░░░░░░░░░░░░░░   20.14 % 
+JSON                     20 mins             █████░░░░░░░░░░░░░░░░░░░░   18.88 % 
+Python                   17 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
+Mermaid                  11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 10 mins       █████████████████████████   100.00 % 
+VS Code                  1 hr 47 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  2 hrs 10 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 47 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -100,7 +100,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BhargavRaghuram/BhargavRaghuram/master/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 19:05:05 UTC
+ Last Updated on 16/12/2026 11:29:18 UTC
 <!--END_SECTION:waka-->
 
 ---
