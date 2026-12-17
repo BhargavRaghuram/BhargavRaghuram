@@ -64,17 +64,17 @@ Sunday                   470 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Markdown                 28 mins             ███████░░░░░░░░░░░░░░░░░░   26.55 % 
-TypeScript               21 mins             █████░░░░░░░░░░░░░░░░░░░░   20.14 % 
-JSON                     20 mins             █████░░░░░░░░░░░░░░░░░░░░   18.88 % 
-Python                   17 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
-Mermaid                  11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
+Markdown                 28 mins             ██████░░░░░░░░░░░░░░░░░░░   23.74 % 
+HTML                     20 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
+Python                   17 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+TypeScript               15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Bash                     13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.40 % 
 
 🔥 Editors: 
-VS Code                  1 hr 47 mins        █████████████████████████   100.00 % 
+VS Code                  2 hrs 1 min         █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 47 mins        █████████████████████████   100.00 % 
+Windows                  2 hrs 1 min         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -100,7 +100,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BhargavRaghuram/BhargavRaghuram/master/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 11:29:18 UTC
+ Last Updated on 17/12/2026 05:18:19 UTC
 <!--END_SECTION:waka-->
 
 ---
