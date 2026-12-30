@@ -64,14 +64,13 @@ Sunday                   758 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Text                     33 mins             ████████████████████████░   96.09 % 
-Python                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  34 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  34 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
@@ -97,7 +96,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BhargavRaghuram/BhargavRaghuram/master/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 06:37:30 UTC
+ Last Updated on 30/12/2026 05:42:46 UTC
 <!--END_SECTION:waka-->
 
 ---
